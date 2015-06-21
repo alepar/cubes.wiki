@@ -1,6 +1,6 @@
 [[my solution output|https://github.com/alepar/cubes/wiki/solution-output]]
  
-# Cubes Puzzle Task
+Cubes Puzzle Task
 
 Create a computer program that solves the given cubes puzzles and
 prints the solution(s) in ASCII format into a file in unfolded format
