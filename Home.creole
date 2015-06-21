@@ -15,7 +15,7 @@ input
 
 --------------
 
-3 unique cubes, took 2.201s
+3 unique cubes, took 1.082s
 
 
             . . □ . □                           
