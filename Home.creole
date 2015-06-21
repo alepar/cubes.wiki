@@ -1,3 +1,4 @@
+
  
                          Cubes Puzzle Task
 
@@ -64,8 +65,10 @@ Additional challenge 2 : How many different cubes exist :
 In the file that you got together with this description you can see
 the pieces of 4 different cubes. The pieces are such that you can plug
 them together in a plane in the order:
+{{{
  1 2 3
  4 5 6
+}}}
 And you can create a cube out of them. How many different sets of
 pieces that fulfill these two criteria exist? One set is different
 from the other if not all pieces in one set have a corresponding
@@ -73,100 +76,20 @@ matching piece in the other set. A corresponding matching piece is a
 piece into which you can transform your piece at hand by rotating or
 mirroring it in two dimensions. No side of a piece must be "flat",
 e.g. a piece that looks like this:
+{{{
  ooooo
  ooooo
  ooooo
  ooooo
  ooooo
+}}}
 would not be allowed. The piece must be physikal producible, e.g a
 piece that has a corner like this is not allowed:
+{{{
      o
  oooo 
  oooo 
  oooo 
  oooo 
-Here the corner would easily break and fall off.
-
-{{{
-input
-
-. . □ . .   □ . □ . □   . . □ . .   
-. □ □ □ .   □ □ □ □ □   . □ □ □ □   
-□ □ 0 □ □   . □ 1 □ .   □ □ 2 □ .   
-. □ □ □ .   □ □ □ □ □   . □ □ □ □   
-. . □ . .   □ . □ . □   . . □ . .   
-
-. □ . □ .   . □ . □ .   . □ . □ .   
-□ □ □ □ .   □ □ □ □ □   . □ □ □ □   
-. □ 3 □ □   . □ 4 □ .   □ □ 5 □ .   
-□ □ □ □ .   □ □ □ □ □   . □ □ □ □   
-□ □ . □ .   □ . □ . .   □ □ . □ □   
-
---------------
-
-3 unique cubes, took 1.082s
-
-
-            . . □ . □                           
-            □ □ □ □ □                           
-            . □ 5 □ .                           
-            □ □ □ □ □                           
-            . □ . □ □                           
-
-□ . □ . □   . . □ . .   . . □ . .   . □ . □ .   
-□ □ □ □ □   . □ □ □ .   □ □ □ □ □   . □ □ □ .   
-. □ 1 □ .   □ □ 0 □ □   . □ 3 □ .   □ □ 2 □ □   
-□ □ □ □ □   . □ □ □ .   □ □ □ □ □   . □ □ □ .   
-□ . □ . □   . . □ . .   . □ . □ □   . . □ . .   
-
-            . □ . □ □                           
-            □ □ □ □ .                           
-            . □ 4 □ □                           
-            □ □ □ □ .                           
-            . □ . □ .                           
-
-
---------------
-
-            . □ . □ □                           
-            □ □ □ □ .                           
-            . □ 4 □ □                           
-            □ □ □ □ .                           
-            . □ . □ .                           
-
-□ . □ . □   . . □ . .   □ □ . □ .   . . □ . .   
-□ □ □ □ □   . □ □ □ .   □ □ □ □ □   . □ □ □ .   
-. □ 1 □ .   □ □ 0 □ □   . □ 3 □ .   □ □ 2 □ □   
-□ □ □ □ □   . □ □ □ .   □ □ □ □ □   . □ □ □ .   
-□ . □ . □   . . □ . .   . . □ . .   . □ . □ .   
-
-            . □ . □ □                           
-            □ □ □ □ □                           
-            . □ 5 □ .                           
-            □ □ □ □ □                           
-            . . □ . □                           
-
-
---------------
-
-            . □ . □ .                           
-            □ □ □ □ .                           
-            . □ 4 □ □                           
-            □ □ □ □ .                           
-            . □ . □ □                           
-
-□ . □ . □   . . □ . .   . □ . □ □   . . □ . .   
-□ □ □ □ □   . □ □ □ .   □ □ □ □ □   . □ □ □ .   
-. □ 1 □ .   □ □ 0 □ □   . □ 5 □ .   □ □ 2 □ □   
-□ □ □ □ □   . □ □ □ .   □ □ □ □ □   . □ □ □ .   
-□ . □ . □   . . □ . .   . . □ . □   . □ . □ .   
-
-            . □ . □ □                           
-            □ □ □ □ □                           
-            . □ 3 □ .                           
-            □ □ □ □ □                           
-            . . □ . .                           
-
-
---------------
 }}}
+Here the corner would easily break and fall off.
