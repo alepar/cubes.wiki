@@ -15,7 +15,7 @@ input
 
 --------------
 
-3 unique cubes, took 0.076s
+3 unique cubes, 9.6ms to solve (104 iters in 1.0s)
 
 
             □ . □ . □                           
