@@ -1,5 +1,3 @@
-[[my solution output|https://github.com/alepar/cubes/wiki/solution-output]]
- 
 Cubes Puzzle Task
 
 Create a computer program that solves the given cubes puzzles and
